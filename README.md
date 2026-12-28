@@ -1,5 +1,4 @@
-# Assembly_8086
-# 8086-Assembly-Engineering-Toolkit
+# Assembly_8086 Engineering Toolkit
 
 A comprehensive lowlevel engineering suite built entirely in 8086 Assembly, featuring a custom interactive text based menu that navigates between an academic GPA calculator and a digital logic & data conversion workstation.
 
