@@ -9,3 +9,6 @@ A comprehensive lowlevel engineering suite built entirely in 8086 Assembly, feat
 * Low-Level Data Converters: Pure assembly implementations of Binary-to-Gray code conversion and ASCII-to-Integer (atoi) parsing.
 # How to run ?
 Copy any file '.asm' source file into : **[emu8086-web](https://github.io)** then click **Compile & Emulate** to launch the interactive menu. 
+
+
+[Screencast From 2026-12-30 21-04-00.webm](https://github.com/user-attachments/assets/2db3f0a0-f8cd-433c-81f9-2ee44d2113b5)
